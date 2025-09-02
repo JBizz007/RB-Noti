@@ -1,4 +1,3 @@
--- Script by IceMinister#9889
 local LibraryName = "Notification Library" -- yes
 local NotificationLibrary = {}
 local TweenService = game:GetService("TweenService")
